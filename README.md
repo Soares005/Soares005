@@ -43,7 +43,13 @@ A web and mobile dashboard for monitoring and managing self-hosted services. It 
 ## Weekly Coding Activity
 
 <!--START_SECTION:waka-->
-_Weekly project coding statistics will appear here after WakaTime is configured._
+| Project | Time this week |
+|---|---:|
+| No coding activity recorded yet | — |
+
+**Total coding time:** 0 secs
+
+_Automatically updated from WakaTime (last 7 days)._
 <!--END_SECTION:waka-->
 
 ## Connect with Me
