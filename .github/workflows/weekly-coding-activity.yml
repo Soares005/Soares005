@@ -1,0 +1,82 @@
+name: Update weekly coding activity
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-coding-activity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Fetch WakaTime weekly project stats and update README
+        env:
+          WAKATIME_OAUTH_TOKEN: ${{ secrets.WAKATIME_OAUTH_TOKEN }}
+        run: |
+          set -euo pipefail
+
+          if [ -z "${WAKATIME_OAUTH_TOKEN:-}" ]; then
+            echo "WAKATIME_OAUTH_TOKEN secret is not configured; skipping."
+            exit 0
+          fi
+
+          curl --fail --silent --show-error \
+            -H "Authorization: Bearer ${WAKATIME_OAUTH_TOKEN}" \
+            "https://api.wakatime.com/api/v1/users/current/stats/last_7_days" \
+            -o /tmp/wakatime-stats.json
+
+          python - <<'PY'
+          import json
+          from pathlib import Path
+
+          readme_path = Path("README.md")
+          readme = readme_path.read_text(encoding="utf-8")
+          stats = json.loads(Path("/tmp/wakatime-stats.json").read_text(encoding="utf-8"))
+          data = stats.get("data", {})
+          projects = data.get("projects", [])
+
+          lines = [
+              "| Project | Time this week |",
+              "|---|---:|",
+          ]
+
+          if projects:
+              for project in sorted(projects, key=lambda item: item.get("total_seconds", 0), reverse=True):
+                  name = str(project.get("name", "Unknown")).replace("|", "\\|")
+                  duration = project.get("text") or "—"
+                  lines.append(f"| {name} | {duration} |")
+          else:
+              lines.append("| No coding activity recorded yet | — |")
+
+          total = data.get("human_readable_total", "")
+          if total:
+              lines += ["", f"**Total coding time:** {total}"]
+
+          lines += ["", "_Automatically updated from WakaTime (last 7 days)._"]
+          section = "\n".join(lines)
+
+          start = "<!--START_SECTION:waka-->"
+          end = "<!--END_SECTION:waka-->"
+          if start not in readme or end not in readme:
+              raise SystemExit("WakaTime section markers were not found in README.md")
+
+          before, remainder = readme.split(start, 1)
+          _, after = remainder.split(end, 1)
+          readme_path.write_text(before + start + "\n" + section + "\n" + end + after, encoding="utf-8")
+          PY
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          if git diff --cached --quiet; then
+            echo "README is already up to date."
+            exit 0
+          fi
+          git commit -m "chore: update weekly coding activity"
+          git push
