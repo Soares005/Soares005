@@ -34,11 +34,6 @@ _Also explored: Java, Haskell and Prolog._
 
 A web and mobile dashboard for monitoring and managing self-hosted services. It brings together Docker container monitoring, system metrics, logs, and integrations with services such as Home Assistant and media applications.
 
-## GitHub Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Soares005&show_icons=true&hide_border=true&rank_icon=github)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Soares005&layout=compact&hide_border=true)
 
 ## Weekly Coding Activity
 
