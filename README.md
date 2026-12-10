@@ -40,13 +40,13 @@ A web and mobile dashboard for monitoring and managing self-hosted services. It 
 <!--START_SECTION:waka-->
 | Project | Time this week |
 |---|---:|
-| Dashboard_mobile-clean | 2 hrs |
 | ElementalChaos | 1 hr 25 mins |
+| Dashboard_mobile-clean | 1 hr 20 mins |
 | testes | 1 hr 2 mins |
 | Projetos | 57 mins |
 | Carol | 21 mins |
 
-**Total coding time:** 5 hrs 46 mins
+**Total coding time:** 5 hrs 7 mins
 
 _Automatically updated from WakaTime (last 7 days)._
 <!--END_SECTION:waka-->
