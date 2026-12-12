@@ -42,10 +42,8 @@ A web and mobile dashboard for monitoring and managing self-hosted services. It 
 |---|---:|
 | ElementalChaos | 1 hr 25 mins |
 | testes | 1 hr 2 mins |
-| Dashboard_mobile-clean | 43 mins |
-| Projetos | 1 min |
 
-**Total coding time:** 3 hrs 13 mins
+**Total coding time:** 2 hrs 27 mins
 
 _Automatically updated from WakaTime (last 7 days)._
 <!--END_SECTION:waka-->
