@@ -41,13 +41,13 @@ A web and mobile dashboard for monitoring and managing self-hosted services. It 
 | Project | Time this week |
 |---|---:|
 | monitor-financas | 7 hrs 16 mins |
-| Dashboard_mobile-clean | 2 hrs 29 mins |
+| Trabalho sidsad | 3 hrs 17 mins |
 | Battery_m-k | 2 hrs 6 mins |
-| Trabalho sidsad | 1 hr 2 mins |
+| Dashboard_mobile-clean | 1 hr 19 mins |
 | WirelessBatteryMonitor | 57 mins |
 | iplocator | 47 mins |
 
-**Total coding time:** 13 hrs 10 mins
+**Total coding time:** 13 hrs 58 mins
 
 _Automatically updated from WakaTime (last 7 days)._
 <!--END_SECTION:waka-->
