@@ -40,15 +40,16 @@ A web and mobile dashboard for monitoring and managing self-hosted services. It 
 <!--START_SECTION:waka-->
 | Project | Time this week |
 |---|---:|
-| monitor-financas | 7 hrs 16 mins |
+| monitor-financas | 5 hrs 42 mins |
 | Trabalho sidsad | 3 hrs 17 mins |
-| GameBacklog | 2 hrs 38 mins |
+| GameBacklog | 3 hrs 2 mins |
 | Battery_m-k | 2 hrs 6 mins |
 | Dashboard_mobile-clean | 1 hr 13 mins |
 | WirelessBatteryMonitor | 57 mins |
 | iplocator | 47 mins |
+| ElementalChaos | 25 mins |
 
-**Total coding time:** 16 hrs 31 mins
+**Total coding time:** 15 hrs 40 mins
 
 _Automatically updated from WakaTime (last 7 days)._
 <!--END_SECTION:waka-->
