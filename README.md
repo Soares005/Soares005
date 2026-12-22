@@ -46,11 +46,10 @@ A web and mobile dashboard for monitoring and managing self-hosted services. It 
 | Antigravity_Landing_Page | 2 hrs 2 mins |
 | Dashboard_mobile-clean | 1 hr 13 mins |
 | iplocator | 47 mins |
-| WirelessBatteryMonitor | 30 mins |
 | ElementalChaos | 25 mins |
-| Battery_m-k | 21 mins |
+| Home_server_Planeamento | 16 mins |
 
-**Total coding time:** 15 hrs 25 mins
+**Total coding time:** 14 hrs 50 mins
 
 _Automatically updated from WakaTime (last 7 days)._
 <!--END_SECTION:waka-->
