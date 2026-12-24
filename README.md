@@ -40,14 +40,13 @@ A web and mobile dashboard for monitoring and managing self-hosted services. It 
 <!--START_SECTION:waka-->
 | Project | Time this week |
 |---|---:|
-| monitor-financas | 5 hrs 4 mins |
-| GameBacklog | 3 hrs 2 mins |
+| GameBacklog | 3 hrs 6 mins |
 | Trabalho sidsad | 2 hrs 14 mins |
-| Antigravity_Landing_Page | 2 hrs 2 mins |
+| Antigravity_Landing_Page | 2 hrs 4 mins |
 | ElementalChaos | 25 mins |
-| Home_server_Planeamento | 16 mins |
+| Home_server_Planeamento | 20 mins |
 
-**Total coding time:** 11 hrs 9 mins
+**Total coding time:** 7 hrs 39 mins
 
 _Automatically updated from WakaTime (last 7 days)._
 <!--END_SECTION:waka-->
